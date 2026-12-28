@@ -18,6 +18,12 @@ A desktop mechatronics prototype that combines RFID card recognition and keypad 
 
 These are firmware configuration values, not independent timing measurements.
 
+## Final hardware prototype
+
+![Original RFID hardware prototype](rfid-final-prototype.jpg)
+
+*Photograph of the team-built final prototype, showing the enclosure, security door, LCD, keypad, status LEDs and RFID reader.*
+
 ## System architecture
 
 ```mermaid
