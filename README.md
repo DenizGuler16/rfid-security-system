@@ -92,7 +92,15 @@ This is an educational prototype, not a commercial or certified security system.
 
 ## Repository scope
 
-This public case study is based on the EEE305 final technical report, the December 2026 prototype and the team's V5 firmware documentation. Raw academic submission files, demonstration credentials and personal identifiers are intentionally excluded. Original team source files are not published here.
+This public case study is based on the EEE305 final technical report, the December 2026 prototype and the team's V5 firmware documentation. Raw academic submission files, original card UIDs, user PINs, the administrator password and personal identifiers are intentionally excluded. With publication permission, the repository includes a sanitized copy of the team-developed V5 firmware.
+
+### Firmware source
+
+- [SmartRFIDSecurityV5.ino](SmartRFIDSecurityV5.ino) — Arduino Uno firmware, with the original default user records, card UIDs, PINs and administrator password replaced by fictitious demo values.
+- Required libraries: MFRC522, Keypad, LiquidCrystal_I2C, Servo; SPI, Wire and EEPROM are supplied by the Arduino environment.
+- Open the sketch in Arduino IDE, install the required libraries, select the Arduino Uno and configure your own bench-test credentials. The included demo values are public placeholders, not security credentials.
+
+The public copy has been reviewed for personal identifiers and hard-coded credentials. It was not recompiled or retested in the publication environment. It is an educational prototype, not production access-control software.
 
 ## Technical references
 
